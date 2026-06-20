@@ -1,0 +1,6 @@
+{
+  "name": "Frost Chat",
+  "description": "A feature-rich, high-performance modern Messenger themed in a premium frosty slate design. Backed by local persistence (Room), user profiles, responsive chat rooms, media sharing, and instant-messaging simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
